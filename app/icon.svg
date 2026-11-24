@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <rect width="64" height="64" fill="#17160f"/>
+  <rect x="6" y="6" width="52" height="52" fill="none" stroke="#f5f1e6" stroke-width="1.5"/>
+  <text x="32" y="43" font-family="Songti SC, SimSun, serif" font-size="30" font-weight="600" fill="#f5f1e6" text-anchor="middle">入</text>
+  <rect x="46" y="12" width="6" height="6" fill="#cf3f1d"/>
+</svg>
